@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.ssr-temp/
+*.local
+*.tsbuildinfo
+.DS_Store
+Thumbs.db
+
+# Keep root source documents local; public/ holds deployed portfolio assets
+/Mujahid GM cover letter.pdf
+/Mujahid__GM_C_V.pdf
+/profile.jpeg
