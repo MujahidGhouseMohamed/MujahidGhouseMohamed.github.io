@@ -34,12 +34,16 @@ type ProjectFilter = 'All' | ProjectCaseStudy['category'];
 
 const CATEGORY_FILTERS: ProjectFilter[] = [
   'All',
+  'Data Analytics',
   'Data Engineering',
   'Streaming & Cloud',
   'AI & Computer Vision',
 ];
 
 const CORE_STACK_STRIP = [
+  'Power BI',
+  'DAX',
+  'Excel',
   'Python',
   'SQL',
   'PySpark',
@@ -135,7 +139,7 @@ export const App: React.FC = () => {
                       Aspiring{' '}
                     </span>
                     <span className="relative inline-block text-[#ef233c]">
-                      Data Engineer
+                      Data Analyst & Data Engineer
                       <svg
                         className="absolute -bottom-2 left-0 h-3 w-full text-[#ef233c] opacity-70"
                         viewBox="0 0 100 10"
@@ -332,8 +336,8 @@ export const App: React.FC = () => {
                 Tools & Technologies <span className="text-[#ef233c]">in Practice</span>
               </h2>
               <p className="mt-4 text-base font-light text-zinc-400">
-                Grouped by data engineering function—reflecting hands-on academic and project
-                implementation without arbitrary skill percentages.
+                Analytics and engineering tools grounded in hands-on project work, without
+                arbitrary skill percentages.
               </p>
             </div>
 
@@ -394,7 +398,7 @@ export const App: React.FC = () => {
                   Featured Work
                 </p>
                 <h2 className="mt-3 font-manrope text-3xl font-semibold tracking-tight text-white sm:text-5xl">
-                  Engineering Case Studies
+                  Analytics & Engineering Projects
                 </h2>
                 <p className="mt-3 max-w-xl text-sm text-zinc-400 sm:text-base">
                   Inspect each system’s architecture, data flow, and implementation details. Click any
@@ -442,7 +446,7 @@ export const App: React.FC = () => {
                   >
                     {isLead && (
                       <div className="absolute -top-3 left-7 rounded-full bg-[#ef233c] px-3 py-0.5 text-[10px] font-bold uppercase tracking-widest text-white">
-                        Core Data Engineering
+                        Featured Project
                       </div>
                     )}
 
@@ -709,7 +713,7 @@ export const App: React.FC = () => {
                 Workflow
               </p>
               <h2 className="mt-3 font-manrope text-3xl font-semibold text-white sm:text-4xl">
-                How I Approach Data Engineering
+                How I Approach Data Work
               </h2>
               <p className="mt-3 text-sm leading-relaxed text-zinc-400 sm:text-base">
                 A structured general workflow guiding how I understand requirements, profile data,
@@ -746,8 +750,7 @@ export const App: React.FC = () => {
               Ready to <span className="text-[#ef233c]">Contribute?</span>
             </h2>
             <p className="mx-auto mt-5 max-w-2xl text-base leading-relaxed text-zinc-400 sm:text-lg">
-              {PROFILE.availability}. Based in {PROFILE.location} and open to entry-level Data
-              Engineering, Cloud Engineering, and ETL roles.
+              Based in {PROFILE.location}. {PROFILE.availability}.
             </p>
 
             <div className="mt-10 flex flex-wrap items-center justify-center gap-4">
@@ -834,7 +837,8 @@ export const App: React.FC = () => {
               </span>
             </div>
             <p className="max-w-sm text-sm leading-relaxed text-zinc-500">
-              Early-career Data Engineer with a B.Tech in Artificial Intelligence and Data Science
+              Early-career Data Analyst and Data Engineer with a B.Tech in Artificial Intelligence
+              and Data Science
               (Pondicherry University, 8.63 CGPA, First Class with Distinction).
             </p>
           </div>

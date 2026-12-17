@@ -17,8 +17,8 @@ export const ProjectArchitectureDiagram: React.FC<ProjectArchitectureDiagramProp
   return (
     <div className="rounded-xl border border-white/10 bg-zinc-950/90 p-4">
       <div className="mb-3 flex items-center justify-between border-b border-white/10 pb-2 font-mono text-[10px] uppercase tracking-widest text-zinc-500">
-        <span>Architecture Flow</span>
-        <span className="text-[#ef233c]">Pipeline</span>
+        <span>Solution Flow</span>
+        <span className="text-[#ef233c]">Data Flow</span>
       </div>
 
       <div className="flex flex-col gap-2 sm:flex-row sm:flex-wrap sm:items-stretch">

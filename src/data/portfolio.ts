@@ -22,7 +22,7 @@ export interface ProjectCaseStudy {
   id: string;
   slug: string;
   title: string;
-  category: 'Data Engineering' | 'Streaming & Cloud' | 'AI & Computer Vision';
+  category: 'Data Analytics' | 'Data Engineering' | 'Streaming & Cloud' | 'AI & Computer Vision';
   role: string;
   period: string;
   shortDescription: string;
@@ -58,8 +58,8 @@ export interface EngineeringStep {
 export const PROFILE = {
   name: 'Mujahid Ghouse Mohamed',
   initials: 'MGM',
-  role: 'Data Engineer',
-  headline: 'Data Engineer | PySpark · Databricks · Airflow · SQL',
+  role: 'Data Analyst & Data Engineer',
+  headline: 'Data Analyst & Data Engineer | Power BI · SQL · Python · PySpark',
   location: 'Abu Dhabi, UAE',
   email: 'gmmujahid2005@gmail.com',
   linkedin: 'https://www.linkedin.com/in/mujahid-ghouse-mohamed',
@@ -68,16 +68,16 @@ export const PROFILE = {
   cvFileName: 'Mujahid_Ghouse_Mohamed_CV.pdf',
   photoPath: '/profile.jpeg',
   heroIntro:
-    'B.Tech graduate in Artificial Intelligence and Data Science (Pondicherry University, 8.63 CGPA, First Class with Distinction) with hands-on project experience building ETL pipelines, streaming architectures, and cloud data workflows using PySpark, Databricks, Apache Airflow, SQL, Kafka, and Microsoft Azure.',
-  availability: 'Open to entry-level & graduate roles in Data Engineering, Cloud Engineering & Analytics Engineering',
+    'B.Tech graduate in Artificial Intelligence and Data Science (Pondicherry University, 8.63 CGPA, First Class with Distinction) with hands-on experience analyzing data and building interactive Power BI dashboards, alongside ETL pipelines, streaming architectures, and cloud data workflows using SQL, Excel, DAX, Python, PySpark, Databricks, Apache Airflow, Kafka, and Microsoft Azure.',
+  availability: 'Open to entry-level & graduate roles in Data Analytics, Data Engineering, Business Intelligence, and Cloud Data',
 } as const;
 
 export const ABOUT = {
   paragraphs: [
-    'I hold a B.Tech in Artificial Intelligence and Data Science from Pondicherry University (SMVEC), graduating with a CGPA of 8.63 and First Class with Distinction. Currently based in Abu Dhabi, UAE, I am focused on starting my career in Data Engineering and Cloud Data Systems.',
-    'Through my academic and project work, I have built practical experience across batch ETL pipelines, distributed data processing, relational and cloud data warehousing, and real-time event streaming. My core technical stack centers on Python, SQL, PySpark, Databricks, Delta Lake, Apache Airflow, Apache Kafka, PostgreSQL, Snowflake, and Microsoft Azure (Event Hubs and ADLS Gen2).',
-    'I approach engineering tasks methodically: understanding the source data and schema constraints first, designing clean transformation and storage layers, validating data quality with explicit null handling and join logic, and automating execution through reliable orchestration. Alongside data engineering, I led the AI-powered smart parking research project and authored a research paper published in Springer Nature’s AISR series.',
-    'My goal is to join an engineering team where I can contribute to building reliable, maintainable, and scalable data pipelines while continuing to deepen my expertise in cloud and distributed data platforms.',
+    'I hold a B.Tech in Artificial Intelligence and Data Science from Pondicherry University (SMVEC), graduating with a CGPA of 8.63 and First Class with Distinction. Based in Abu Dhabi, UAE, I am pursuing opportunities in both Data Analytics and Data Engineering.',
+    'My project work spans interactive Power BI reporting, data modeling, and business-focused analysis as well as batch ETL pipelines, distributed processing, cloud warehousing, and real-time event streaming. I use Power BI, DAX, Excel, SQL, and Python for analytics, alongside PySpark, Databricks, Delta Lake, Apache Airflow, Kafka, PostgreSQL, Snowflake, and Microsoft Azure for data engineering.',
+    'I approach data work by first understanding the question and source data, then validating and modeling it carefully. I build dashboards that make operational trends clear and pipelines that produce reliable, reusable data. Alongside analytics and engineering projects, I led the AI-powered smart parking research project and authored a paper published in Springer Nature’s AISR series.',
+    'I am looking to contribute to a team that turns data into useful insights and dependable data products, while continuing to grow across analytics, business intelligence, and modern data platforms.',
   ],
   highlights: [
     { label: 'Degree', value: 'B.Tech AI & Data Science' },
@@ -91,11 +91,11 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
   {
     id: 'programming',
     title: 'Programming & Querying',
-    subtitle: 'Core languages for pipeline development, transformations, and relational querying',
+    subtitle: 'Core languages for analysis, data transformations, and relational querying',
     accent: 'sky',
     items: [
       { name: 'Python', note: 'ETL scripting, PySpark jobs & API services' },
-      { name: 'SQL', note: 'Delta table transformations & relational queries' },
+      { name: 'SQL', note: 'Data analysis, transformations & relational queries' },
     ],
   },
   {
@@ -126,10 +126,13 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
   },
   {
     id: 'analytics-cloud',
-    title: 'Cloud, Analysis & Project Libraries',
-    subtitle: 'Cloud ecosystem, statistical analysis, and AI/API tools applied in projects',
+    title: 'Analytics, BI & Project Libraries',
+    subtitle: 'Business intelligence, statistical analysis, cloud, and project tools',
     accent: 'emerald',
     items: [
+      { name: 'Power BI', note: 'Interactive dashboards & data modeling' },
+      { name: 'DAX', note: 'Measures for delivery and fulfillment analysis' },
+      { name: 'Excel', note: 'Spreadsheet-based analysis and reporting' },
       { name: 'Microsoft Azure', note: 'Event Hubs & ADLS Gen2 integration' },
       { name: 'Pandas & NumPy', note: 'Data manipulation & numerical computing' },
       { name: 'EDA & Data Cleaning', note: 'Profiling, null handling & validation' },
@@ -141,6 +144,40 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
 ];
 
 export const PROJECTS: ProjectCaseStudy[] = [
+  {
+    id: 'supply-chain-dashboard',
+    slug: 'supply-chain-performance-dashboard',
+    title: 'Supply Chain Performance Dashboard',
+    category: 'Data Analytics',
+    role: 'Power BI Developer',
+    period: 'Independent Project',
+    shortDescription:
+      'Interactive Power BI dashboard analysing 100 orders to track on-time, in-full, and OTIF delivery performance and compare fulfillment trends across warehouses, transport modes, and months.',
+    problemStatement:
+      'Supply chain teams need a clear view of delivery reliability, delays, and quantity fulfillment to identify where orders are falling short and compare performance across operational dimensions.',
+    myContribution:
+      'Built an interactive dashboard using a modeled order dataset of 100 orders, with views for on-time, in-full, and OTIF performance, delivery delays, and ordered versus delivered quantity.',
+    technicalApproach:
+      'Structured the data model with fact, material, and date tables, then used DAX measures and interactive filters to explore delivery performance by region, warehouse, transport mode, and month.',
+    implementationDetails: [
+      'Analyzed 100 orders and tracked on-time, in-full, and OTIF delivery performance.',
+      'Compared delivery delays across warehouses and transport modes.',
+      'Visualized ordered versus delivered quantity by month to highlight fulfillment patterns.',
+      'Modeled the data with fact, material, and date tables and added filters for region, warehouse, transport mode, and month.',
+    ],
+    technologies: ['Power BI', 'DAX', 'Excel'],
+    architectureNodes: [
+      { id: 'orders', label: 'Order Data', sublabel: '100 orders · delivery & quantity fields', layer: 'source' },
+      { id: 'model', label: 'Data Model', sublabel: 'Fact · Material · Date tables', layer: 'process' },
+      { id: 'measures', label: 'DAX Measures', sublabel: 'On-time · In-full · OTIF', layer: 'process' },
+      { id: 'report', label: 'Power BI Dashboard', sublabel: 'Warehouse, mode, region & month filters', layer: 'process' },
+    ],
+    architectureSummary:
+      'Order Data → Fact, Material & Date Model → DAX Delivery Measures → Interactive Power BI Dashboard with Region, Warehouse, Transport Mode & Month Filters',
+    links: [],
+    documentedOutcome:
+      'Delivered an interactive view of OTIF and fulfillment performance across 100 orders, making delay, warehouse, transport-mode, and monthly quantity trends easy to compare.',
+  },
   {
     id: 'garden-shop-etl',
     slug: 'garden-shop-revenue-etl',
@@ -354,20 +391,20 @@ export const ENGINEERING_APPROACH: EngineeringStep[] = [
   },
   {
     step: '03',
-    title: 'Design the Architecture',
+    title: 'Choose the Right Approach',
     description:
-      'Structure clear ingestion, cleansing, and curated storage layers—whether Bronze/Silver/Gold Delta tables or Kafka/Event Hubs into cloud lake storage.',
+      'Select a suitable analytical model or data architecture, from fact and dimension tables for reporting to curated lakehouse layers for downstream use.',
   },
   {
     step: '04',
     title: 'Build, Validate & Orchestrate',
     description:
-      'Implement transformations in PySpark and SQL with explicit join and null handling, then orchestrate repeatable execution through Apache Airflow DAGs.',
+      'Build clear dashboards and DAX measures or implement PySpark and SQL transformations with explicit validation; orchestrate repeatable pipelines where needed.',
   },
   {
     step: '05',
     title: 'Monitor & Refine',
     description:
-      'Track pipeline runs via orchestration logs and UI, verify output consistency in target warehouses like Snowflake or ADLS Gen2, and iterate cleanly.',
+      'Review dashboard results with business questions in mind and verify pipeline outputs in target warehouses like Snowflake or ADLS Gen2; refine based on findings.',
   },
 ];
