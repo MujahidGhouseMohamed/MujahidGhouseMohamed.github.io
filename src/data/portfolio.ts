@@ -174,7 +174,13 @@ export const PROJECTS: ProjectCaseStudy[] = [
     ],
     architectureSummary:
       'Order Data → Fact, Material & Date Model → DAX Delivery Measures → Interactive Power BI Dashboard with Region, Warehouse, Transport Mode & Month Filters',
-    links: [],
+    links: [
+      {
+        label: 'GitHub Profile',
+        url: 'https://github.com/MujahidGhouseMohamed/',
+        kind: 'github',
+      },
+    ],
     documentedOutcome:
       'Delivered an interactive view of OTIF and fulfillment performance across 100 orders, making delay, warehouse, transport-mode, and monthly quantity trends easy to compare.',
   },

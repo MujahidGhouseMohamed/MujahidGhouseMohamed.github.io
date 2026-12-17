@@ -135,9 +135,6 @@ export const App: React.FC = () => {
                     {PROFILE.name}
                   </span>
                   <span className="mt-2 block text-3xl font-semibold sm:text-5xl">
-                    <span className="bg-gradient-to-b from-white via-white to-white/50 bg-clip-text text-transparent">
-                      Aspiring{' '}
-                    </span>
                     <span className="relative inline-block text-[#ef233c]">
                       Data Analyst & Data Engineer
                       <svg
